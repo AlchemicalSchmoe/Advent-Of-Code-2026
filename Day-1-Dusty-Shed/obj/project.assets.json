@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-of-Code-2026\\Advent-of-Code-2026\\Day-1-Dusty-Shed\\Day-1-Dusty-Shed.csproj",
+      "projectUniqueName": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2026\\Day-1-Dusty-Shed\\Day-1-Dusty-Shed.csproj",
       "projectName": "Day-1-Dusty-Shed",
-      "projectPath": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-of-Code-2026\\Advent-of-Code-2026\\Day-1-Dusty-Shed\\Day-1-Dusty-Shed.csproj",
+      "projectPath": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2026\\Day-1-Dusty-Shed\\Day-1-Dusty-Shed.csproj",
       "packagesPath": "C:\\Users\\smspr\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-of-Code-2026\\Advent-of-Code-2026\\Day-1-Dusty-Shed\\obj\\",
+      "outputPath": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2026\\Day-1-Dusty-Shed\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

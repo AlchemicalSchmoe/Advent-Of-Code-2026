@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Day-1-Dusty-Shed")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f70f6466634dbad3643eb13f6e7d6ab26ac44c1a")]
 [assembly: System.Reflection.AssemblyProductAttribute("Day-1-Dusty-Shed")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Day-1-Dusty-Shed")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

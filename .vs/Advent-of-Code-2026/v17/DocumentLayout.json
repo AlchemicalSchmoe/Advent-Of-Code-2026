@@ -1,9 +1,9 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-of-Code-2026\\Advent-of-Code-2026\\",
+  "WorkspaceRootPath": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2026\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{24D94014-F2B7-4AD7-9C06-1BDAF0F64B59}|Day-1-Dusty-Shed\\Day-1-Dusty-Shed.csproj|c:\\users\\smspr\\onedrive\\desktop\\programming-languages\\advent-of-code-2026\\advent-of-code-2026\\day-1-dusty-shed\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{24D94014-F2B7-4AD7-9C06-1BDAF0F64B59}|Day-1-Dusty-Shed\\Day-1-Dusty-Shed.csproj|c:\\users\\smspr\\onedrive\\desktop\\programming-languages\\advent-of-code-2026\\day-1-dusty-shed\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{24D94014-F2B7-4AD7-9C06-1BDAF0F64B59}|Day-1-Dusty-Shed\\Day-1-Dusty-Shed.csproj|solutionrelative:day-1-dusty-shed\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -23,11 +23,11 @@
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-of-Code-2026\\Advent-of-Code-2026\\Day-1-Dusty-Shed\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2026\\Day-1-Dusty-Shed\\Program.cs",
               "RelativeDocumentMoniker": "Day-1-Dusty-Shed\\Program.cs",
-              "ToolTip": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-of-Code-2026\\Advent-of-Code-2026\\Day-1-Dusty-Shed\\Program.cs",
+              "ToolTip": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2026\\Day-1-Dusty-Shed\\Program.cs",
               "RelativeToolTip": "Day-1-Dusty-Shed\\Program.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAgwCcAAABBAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T05:53:04.46Z",
               "IsPinned": true,
@@ -38,9 +38,9 @@
               "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2016-Day-1\\Program.cs",
-              "RelativeDocumentMoniker": "..\\..\\Advent-Of-Code-2016-Day-1\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Advent-Of-Code-2016-Day-1\\Program.cs",
               "ToolTip": "C:\\Users\\smspr\\OneDrive\\Desktop\\Programming-Languages\\Advent-Of-Code-2016-Day-1\\Program.cs",
-              "RelativeToolTip": "..\\..\\Advent-Of-Code-2016-Day-1\\Program.cs",
+              "RelativeToolTip": "..\\Advent-Of-Code-2016-Day-1\\Program.cs",
               "ViewState": "AgIAAAkAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-06T05:54:13.279Z"

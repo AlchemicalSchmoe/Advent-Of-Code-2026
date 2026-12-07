@@ -7,8 +7,11 @@ public class DayOne
 {
     public static void Main(string[] args)
     {
-        Console.WriteLine("The product of the number of gizmos, apparatuses, and contraptions is " + FindTopThreeProduct(CreateIDHash("sample_dusty_shed_input.txt")));
-        Console.WriteLine("The product of the number of gizmos, apparatuses, and contraptions is " + FindTopThreeProduct(CreateIDHash("dusty_shed_input.txt")));
+        //Console.WriteLine("The product of the number of gizmos, apparatuses, and contraptions is " + FindTopThreeProduct(CreateIDHash("sample_dusty_shed_input.txt"), true));
+        //Console.WriteLine("The product othe number of thingamabobs, thingamajigs, and screws is " + FindTopThreeProduct(CreateIDHash("sample_dusty_shed_input.txt"), false));
+        Console.WriteLine("The product of the number of gizmos, apparatuses, and contraptions is " + FindTopThreeProduct(CreateIDHash("dusty_shed_input.txt"), true));
+        Console.WriteLine("The product othe number of thingamabobs, thingamajigs, and screws is " + FindTopThreeProduct(CreateIDHash("dusty_shed_input.txt"), false));
+
     }
 
     public static Dictionary<int, int> CreateIDHash(string fileName)
@@ -35,7 +38,7 @@ public class DayOne
         return hash;
     }
 
-    public static int FindTopThreeProduct(Dictionary<int,int> hash)
+    public static int FindTopThreeProduct(Dictionary<int, int> hash, bool top)
     {
         // Saves number of times each integer appears in the list
         int[] Keys = hash.Keys.ToArray();
@@ -57,7 +60,7 @@ public class DayOne
                 }
             }
         }
-        return Keys[Keys.Length - 3] * Keys[Keys.Length - 2] * Keys[Keys.Length - 1];
+        return top ? (Keys[Keys.Length - 3] * Keys[Keys.Length - 2] * Keys[Keys.Length - 1]) : (Keys[0] * Keys[1] * Keys[2]);
     }
     public static int DoubleInsertionSort(Dictionary<int, int> hash)
     {
